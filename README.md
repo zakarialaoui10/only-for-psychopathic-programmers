@@ -2,7 +2,7 @@
 change  repo 
 ssr in c / asm  
 go ? 
-0- 
+0-1
 -->  
  
 # programming-for-psychopaths                     

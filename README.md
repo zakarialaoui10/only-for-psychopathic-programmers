@@ -1,7 +1,8 @@
 <!-- 
 change  repo 
 ssr in c / asm  
-go ?  
+go ? 
+0- 
 -->  
  
 # programming-for-psychopaths                     
